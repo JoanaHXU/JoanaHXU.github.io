@@ -17,7 +17,12 @@ My recent research interests mainly focus on VLA post-training for long-horizon 
 ## Publications (Selected/[Full List](https://scholar.google.com.sg/citations?view_op=list_works&hl=en&hl=en&user=_tNUciIAAAAJ))
 *\* Equal contribution †Corresponding author*
 
-- Keypose Exploration: Efficient Automatic Trajectory Labelling and Cross-Embodiment Policy Transfer   
+- [Decompose and Reorganize: Planning with Primitives and Visuomotor Policies Learned from Demonstrations](https://ieeexplore.ieee.org/abstract/document/11806021)
+  Yizhou Chen, **Hang Xu†**, Dongjie Yu, Yupu Lu, Tengye Xu, Zeqing Zhang, Wei Zhang, Yi Ren, Ben M. Chen, and Jia Pan
+  *TRO*, 2026 [[arxiv]](https://arxiv.org/pdf/2607.25397) [[project]](https://dr-lfd.github.io/DR-LfD-website/)
+  
+
+- [Keypose Exploration: Efficient Automatic Trajectory Labelling and Cross-Embodiment Policy Transfer](https://arxiv.org/pdf/2606.29028)   
   Yupu Lu, **Hang Xu**, Yizhou Chen, Jia Pan     
   *IROS*, 2026
   
@@ -37,11 +42,6 @@ My recent research interests mainly focus on VLA post-training for long-horizon 
   *TASE*, 2025  [[arxiv]](https://www.arxiv.org/pdf/2601.12116) [[code]](https://github.com/JoanaHXU/BiKC-plus)
   
 
-- [SViP: Sequencing Bimanual Visuomotor Policies with Object-Centric Motion Primitives](https://arxiv.org/pdf/2506.18825)   
-  Yizhou Chen, **Hang Xu**, Dongjie Yu, Zeqing Zhang, Yi Ren, Jia Pan     
-  *RSS*, Workshop on Out-of-Distribution Generalization, 2025
-  
-
 - [BiKC: Keypose-Conditioned Consistency Policy for Bimanual Robotic Manipulation](https://arxiv.org/pdf/2406.10093)   
   Dongjie Yu\*, **Hang Xu\***, Yizhou Chen, Yi Ren, Jia Pan     
   *WAFR*, 2024 [[code]](https://github.com/JoanaHXU/BiKC)
@@ -54,12 +54,8 @@ My recent research interests mainly focus on VLA post-training for long-horizon 
   
 - [Spiking pitch black: Poisoning an Unknown Environment to Attack Unknown Reinforcement Learners](https://www.ifaamas.org/Proceedings/aamas2022/pdfs/p1409.pdf)      
   **Hang Xu**, Xinghua Qu, Zinovi Rabinovich   
-  *AAMAS*, 2022   
+  *AAMAS*, 2022
   
-  
-- [Policy Resilience to Environment Poisoning Attack on Reinforcement Learning](https://arxiv.org/pdf/2304.12151)    
-  **Hang Xu**, Xinghua Qu, Zinovi Rabinovich   
-  *NeurIPS*, Machine Learning Safety Workshop, 2022   
   
 - [Transferable Environment Poisoning: Training-time Attack on Reinforcement Learning](https://ifmas.csc.liv.ac.uk/Proceedings/aamas2021/pdfs/p1398.pdf)    
   **Hang Xu**, Rundong Wang, Lev Raizman, Zinovi Rabinovich    
