@@ -17,7 +17,7 @@ My recent research interests mainly focus on VLA post-training for long-horizon 
 ## Publications (Selected/[Full List](https://scholar.google.com.sg/citations?view_op=list_works&hl=en&hl=en&user=_tNUciIAAAAJ))
 *\* Equal contribution †Corresponding author*
 
-- [Decompose and Reorganize: Planning with Primitives and Visuomotor Policies Learned from Demonstrations](https://ieeexplore.ieee.org/abstract/document/11806021)
+- [Decompose and Reorganize: Planning with Primitives and Visuomotor Policies Learned from Demonstrations](https://ieeexplore.ieee.org/abstract/document/11806021)   
   Yizhou Chen, **Hang Xu†**, Dongjie Yu, Yupu Lu, Tengye Xu, Zeqing Zhang, Wei Zhang, Yi Ren, Ben M. Chen, and Jia Pan     
   *TRO*, 2026 [[arxiv]](https://arxiv.org/pdf/2607.25397) [[project]](https://dr-lfd.github.io/DR-LfD-website/)
   
